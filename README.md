@@ -1,13 +1,4 @@
-## Hi there 👋 I am OM Prasad Nayak
-
-<!--
-**oMnayak13/oMnayak13** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m look# 👋 Hi, I'm Om Nayak
+# 👋 Hi, I'm Om Prasad Nayak
 
 🎓 B.Tech Student | 💻 Aspiring Software Engineer
 🚀 Passionate about DSA, Data Analytics & Machine Learning
@@ -83,11 +74,6 @@ Here are some ideas to get you started:
 
 ---
 
-## 📊 GitHub Stats
-
-![Om's GitHub stats](https://github-readme-stats.vercel.app/api?username=oMnayak13\&show_icons=true\&theme=tokyonight)
-
----
 
 ## 🔥 Current Focus
 
@@ -99,7 +85,9 @@ Here are some ideas to get you started:
 
 ## 📫 Connect With Me
 
-* 📧 Email: [nayakom071@gmail.com]
-* 💼 LinkedIn: 
+* 📧 Email: [nayakom071@gmail.com](mailto:nayakom071@gmail.com)
+* 💼 LinkedIn: (add your link)
 
 ---
+
+⭐ *"Consistency beats talent when talent doesn’t work hard"*
